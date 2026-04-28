@@ -16,7 +16,6 @@ font-style: normal;
    left: 90px;
  }
 
-
  #bg {
     position: fixed;
     top: 0;
@@ -31,6 +30,29 @@ font-style: normal;
     height: 100%;
     object-fit: cover;
 } */
+
+ul {
+   list-style: none;
+   margin: 0;
+   padding: 0;
+   display: flex;
+   gap: 20px;
+   position: absolute;
+   top:20px;
+   right:50px;
+}
+
+ul li a {
+   text-decoration: none;
+   font-family: monospace;
+   color: black;
+   padding: 3px;
+}
+
+ul li a:hover {
+   color: white;
+   background-color: black;
+}
 
  h1 {
    font-family: "swashington-jf", sans-serif;
@@ -53,24 +75,79 @@ font-style: normal;
    text-align: center;
 
  } */
+.box {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin: 10% auto;
+}
+
+.container {
+   /* background-color: rgb(255, 202, 202); */
+   width: 100%;
+   display: flex;
+   overflow-x: scroll;
+}
+
+.container::-webkit-scrollbar {
+   display: none;
+}
+
+/* .container div {
+   width: 100%;
+   display: grid;
+   grid-template-columns: auto auto auto;
+   flex: none;
+} */
+
+
+/* .container  {
+   display: flex;
+   align-items: center;
+   justify-content: flex-start;
+   gap: 40px;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   overflow: hidden;
+   width: 80%;
+} */
+
+#backbutton, #nextbutton{
+   width: 80px;
+   margin: 40px;
+   cursor: pointer;
+}
+
 
 .project .hover {
    display: none;
 }
 
 .put_a_cap_on_it {
-   width: 300px;
+   width:500px;
+   margin-right: 50px;
+
 }
 
 .no_man_is_an_island {
-   width: 300px;
+   width: 500px;
 }
 
 .hundred_caps_later {
-   width: 300px;
+   width:400px;
+   margin-top: 30px;
+   margin-left: 20px;
+   margin-right: 20px;
 
 }
-
 .dear_diary {
-   width:300px;
+   width:350px;
+   margin-left: 100px;
+   margin-right: 100px;
+
+}
+.what_we_are_made_of {
+   width: 400px;
 }
