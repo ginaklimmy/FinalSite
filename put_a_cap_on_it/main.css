@@ -1,3 +1,56 @@
-* {
+/* 
+PARABOLICA
+font-family: "parabolica", sans-serif;
+font-weight: 400;
+font-style: normal;
+font-style: italic;
+ */
+ 
+ * {
     box-sizing: border-box;
+}
+
+ html {
+    margin:0;
+ }
+
+
+h1 {
+    margin-bottom: 6vw;
+    margin-top: 3vw;
+    margin-left: 3vw;
+    font-family: "parabolica", sans-serif;
+    font-weight: 400;
+    font-style: ITALIC;
+
+}
+
+
+p {
+    text-align: left;
+    margin-top: 5vw;
+    margin-bottom: 20vw;
+    margin-left: 3vw;
+    font-family: "parabolica", sans-serif;
+    font-weight: 400;
+    font-style: ITALIC;
+
+}
+
+.container {
+    display: flex;
+    align-items: flex-start;
+    gap:4vw;
+}
+
+.basket {
+    width: 800px;
+}
+
+.right {
+position: relative;
+}
+
+.spreads {
+    width: 300px;
 }
