@@ -7,13 +7,15 @@ font-style: normal;
 
  html {
    margin:0;
-    background-color: rgb(255, 249, 237);
+   background-color: rgb(255, 249, 237);
  }
 
  #name {
-   width: 200px;
-   position: relative;
-   left: 90px;
+   width: 250px;
+   position: fixed;
+   top: 10px;
+   left: 60px;
+   z-index: 100;
  }
 
  #bg {
@@ -25,21 +27,106 @@ font-style: normal;
     z-index: -1;
 }
 
+.kiwiphoto {
+   width: 450px;
+   position: absolute;
+   top: 150px;
+   right: 250px;
+}
+
+.kiwi {
+   background-color: rgba(255, 255, 255, 0.635);
+   border: 1px solid black;
+   width: 180px;
+   padding: 10px;
+   position: absolute;
+   top: 250px;
+   right: 520px;
+}
+
+.kiwi_name {
+      font-family: monospace;
+      font-size: 15px;
+}
+.kiwi_about {
+      font-family: monospace;
+      font-size: 10px;
+}
+
+.stormiphoto {
+   width: 450px;
+   position: absolute;
+   top: 180px;
+   right: 50px;
+   z-index: -1;
+}
+
+.stormi {
+   background-color: rgba(255, 255, 255, 0.635);
+   border: 1px solid black;
+   width: 180px;
+   padding: 10px;
+   position: absolute;
+   top: 400px;
+   right: 50px;
+}
+
+.stormi_name {
+      font-family: monospace;
+      font-size: 15px;
+}
+.stormi_about {
+      font-family: monospace;
+      font-size: 10px;
+}
+
+
 /* bg-video {
     width: 100%;
     height: 100%;
     object-fit: cover;
 } */
 
+#works {
+   text-decoration: none;
+   font-family: monospace;
+   font-size: 20px;
+}
+
+.works {
+   margin-left: 55px;
+   position: absolute;
+   left: 55px;
+   top: 50vh;
+
+}
+
 ul {
    list-style: none;
    margin: 0;
    padding: 0;
-   display: flex;
-   gap: 20px;
+   /* display: flex; */
+   gap: 30px;
+}
+
+ul li {
+   padding-bottom: 10px;
+   position: relative;
+}
+
+.img_preview {
    position: absolute;
-   top:20px;
-   right:50px;
+   left: 150px;
+   top:0;
+   width: 600px;
+
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 0.2s ease;
+}
+
+ul li:hover .img_preview {
+   opacity: 1;
 }
 
 ul li a {
@@ -47,6 +134,7 @@ ul li a {
    font-family: monospace;
    color: black;
    padding: 3px;
+   font-size: 15px;
 }
 
 ul li a:hover {
