@@ -14,3 +14,23 @@ scrollContainer.addEventListener("wheel", (evt) => {
     evt.preventDefault();
     scrollContainer.scrollLeft += evt.deltaY;
 })
+
+
+$(".kiwiphoto").hover(
+   function() {
+      $(".kiwi").show();
+   },
+   function() {
+      $(".kiwi").hide();
+   }
+);
+
+$(".stormiphoto").hover(
+   function() {
+      $(".stormi").show();
+   },
+   function() {
+      $(".stormi").hide();
+   }
+);
+
